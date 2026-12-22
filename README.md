@@ -1,4 +1,4 @@
-# Pede Diagnóstico e Correção (Windows)
+# Pen Drive de Reparo v2 — Kit Completo de Diagnóstico e Correção (Windows)
 
 Kit de pen drive capaz de diagnosticar e corrigir praticamente todos os problemas comuns de um PC Windows. Menu único, diagnóstico primeiro, correção com confirmação e ponto de restauração antes dos reparos grandes.
 
